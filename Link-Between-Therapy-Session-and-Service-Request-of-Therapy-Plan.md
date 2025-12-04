@@ -47,9 +47,7 @@ The `update_service_request_status` function in `service_request.py` handles the
 - Service Requests prevent duplicate Therapy Session creation [8](#1-7) 
 - The UI provides buttons to create Therapy Sessions directly from Service Requests [9](#1-8) 
 
-Wiki pages you might want to explore:
-- [System Architecture and Design (Tacten/biograph)](/wiki/Tacten/biograph#1.1)
-- [Inpatient Services and Occupancy Management (Tacten/biograph)](/wiki/Tacten/biograph#5.3)
+
 
 ### Citations
 
