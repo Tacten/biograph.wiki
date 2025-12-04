@@ -11,7 +11,7 @@ def after_insert(self):
         update_service_request_status(
             self.service_request, self.doctype, self.name, "completed-Request Status"
         )
-``` [2](#1-1) 
+```
 
 ### 2. When Therapy Session is Submitted
 ```python
@@ -19,7 +19,7 @@ def on_submit(self):
     # ... other code ...
     if self.service_request:
         frappe.db.set_value("Service Request", self.service_request, "status", "Completed")
-``` [3](#1-2) 
+```
 
 ### 3. When Therapy Session is Cancelled
 ```python
@@ -27,7 +27,7 @@ def on_cancel(self):
     # ... other code ...
     if self.service_request:
         frappe.db.set_value("Service Request", self.service_request, "status", "active-Request Status")
-``` [4](#1-3) 
+```
 
 ## Complete Workflow
 
