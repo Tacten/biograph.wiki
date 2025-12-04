@@ -1,4 +1,4 @@
-Yes, there is a link between Therapy Plan and Service Request. The `Therapy Plan Detail` child table has a `service_request` field that stores the reference to the Service Request [1](#1-0) .
+Link between Therapy Plan and Service Request. The `Therapy Plan Detail` child table has a `service_request` field that stores the reference to the Service Request [1](#1-0) .
 
 ## Linking Session Status Changes to Service Request
 
